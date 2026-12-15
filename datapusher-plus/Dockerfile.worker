@@ -15,7 +15,7 @@
 # ckan/ckan-dev:2.11 doesn't ship an arm64 manifest; pin to linux/amd64
 # so Docker on Apple Silicon builds via emulation instead of failing
 # with ``no match for platform in manifest``.
-FROM --platform=linux/amd64 ckan/ckan-dev:2.11
+FROM --platform=linux/amd64 ckan/ckan-dev:2.11.5
 
 ARG QSV_VERSION=25.0.0
 ARG QSV_RELEASE=https://github.com/dathere/qsv/releases/download
