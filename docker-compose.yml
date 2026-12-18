@@ -66,8 +66,7 @@ services:
       - pip_cache:/root/.cache/pip
       - local_bin:/usr/local/bin
       - home_dir:/srv/app/
-      - site_packages:/usr/lib/python3.10/site-packages
-      #- ckan_ini:/etc/ckan/default
+      - site_packages:/usr/local/lib/python3.10/site-packages
 
     networks:
       - ckannet
@@ -98,7 +97,6 @@ services:
     volumes:
       - ckan_storage:/var/lib/ckan
       - pip_cache:/root/.cache/pip
-      - local_bin:/usr/local/bin
       - home_dir:/srv/app/
       - site_packages:/usr/local/lib/python3.10/site-packages
     depends_on:
@@ -200,7 +198,6 @@ services:
       # Código fuente montado editable; cambios en DP+ se toman con docker compose restart prefect-worker.
       - ckan_storage:/var/lib/ckan
       - pip_cache:/root/.cache/pip
-     # - local_bin:/usr/local/bin
       - home_dir:/srv/app/
       - site_packages:/usr/local/lib/python3.10/site-packages
 
